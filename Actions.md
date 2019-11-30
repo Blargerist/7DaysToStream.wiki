@@ -1,5 +1,25 @@
 | Type | Parameters |
 | :---: | :---: |
 | `"command"` | `"command": "say 'Hello World'"` Command to run. |
-| `"spawn_entity"` | `"entity": "zombieBusinessMan"` Entity to spawn. `"count": "2"` Supports math operations and variables from the condition of the event. `"minDistance": 5` Minimum distance to spawn the entity. Default 25. `"maxDistance": 15` Maximum distance to spawn the entity. Default 50. `"mustSpawnOnGround": false` Whether the entity can spawn in the air. Default false. |
+| `"spawn_entity"` | `"entity": "zombieBusinessMan"` Entity to spawn. `"count": "2"` Supports math operations and variables from the condition of the event. `"minDistance": 5` Minimum distance to spawn the entity. Default 25. `"maxDistance": 15` Maximum distance to spawn the entity. Default 50. `"mustSpawnOnGround": false` Whether the entity can spawn in the air. Default false. `"bodyDamage": 31` Sets the body damage flags for the entity. See below. |
 | `"give_item"` | `"item": "ammo9mmBulletBall"` Item to give. `"count": "16"` Supports math operations and variables from the condition of the event. `"minQuality": 1` Minimum quality for the item. Default 1. `"maxQuality": 6` Maximum quality for the item. Default 6. |
+
+
+### Body Damage Flags
+Flags can be added together to use multiple at once. For instance, 31 would be both `No Head` and `No Arms`.
+
+| Flag | Value |
+| :---: | :---: |
+| No Head | `1` |
+| No Upper Left Arm | `2` |
+| No Lower Left Arm | `4` |
+| No Upper Right Arm | `8` |
+| No Lower Right Arm | `16` |
+| No Arms | `30` |
+| No Upper Left Leg | `32` |
+| No Lower Left Leg | `64` |
+| No Upper Right Leg | `128` |
+| No Lower Right Leg | `256` |
+| No Legs | `480` |
+| Crippled Left Leg | `4096` |
+| Crippled Right Leg | `8192` |
