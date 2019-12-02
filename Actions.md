@@ -6,6 +6,7 @@
 | `"next_bloodmoon"` |  | Skips to the next bloodmoon day at 10pm. |
 | `"next_morning"` |  | Skips to the next morning at 4am. |
 | `"next_night"` |  | Skips to the next night at 10pm. |
+| '"meteor"' | `"count": "5"` Supports math operations and variables from the condition of the event. `"minDistance": 5` Minimum distance to spawn the meteor horizontally. Default 10. `"maxDistance": 15` Maximum distance to spawn the meteor horizontally. Default 50. | Spawns a "meteor" nearby which falls to the ground and explodes. With how much lag falling blocks can cause, I suggest not spawning too many at once. |
 
 
 ### Body Damage Flags
