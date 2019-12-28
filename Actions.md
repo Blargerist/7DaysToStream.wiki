@@ -8,6 +8,11 @@
 | `"next_night"` |  | Skips to the next night at 10pm. |
 | '"meteor"' | `"count": "5"` Supports math operations and variables from the condition of the event. `"minDistance": 5` Minimum distance to spawn the meteor horizontally. Default 10. `"maxDistance": 15` Maximum distance to spawn the meteor horizontally. Default 50. | Spawns a "meteor" nearby which falls to the ground and explodes. With how much lag falling blocks can cause, I suggest not spawning too many at once. |
 | `"use_item"` |  | Uses and releases the left click action on the item currently held by the player. This includes fists. |
+| `"fill_health"` |  | Fills the health/max health of the player. |
+| `"fill_water"` |  | Fills the water of the player. |
+| `"fill_stamina"` |  | Fills the stamina/max stamina/food of the player. Max stamina and food are the same internally, and so must be done together. |
+| `"push"` | `"magnitude": 2` Strength of the push. 1 is equivalent to a jump. Default 1. | Pushes the player in a random direction. |
+| `"sound"` | `"sound": "bearalert"` The sound to play. | Plays a sound behind the player. |
 
 
 ### Body Damage Flags
