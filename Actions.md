@@ -12,7 +12,7 @@
 | `"fill_water"` |  | Fills the water of the player. |
 | `"fill_stamina"` |  | Fills the stamina/max stamina/food of the player. Max stamina and food are the same internally, and so must be done together. |
 | `"push"` | `"magnitude": 2` Strength of the push. 1 is equivalent to a jump. Default 1. | Pushes the player in a random direction. |
-| `"sound"` | `"sound": "bearalert"` The sound to play. | Plays a sound behind the player. |
+| `"sound"` | `"sound": "bearalert"` The sound to play. | Plays a sound behind the player. Is randomized a bit in distance/direction. |
 
 
 ### Body Damage Flags
