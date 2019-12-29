@@ -33,3 +33,7 @@ Flags can be added together to use multiple at once. For instance, 31 would be b
 | No Legs | `480` |
 | Crippled Left Leg | `4096` |
 | Crippled Right Leg | `8192` |
+
+
+### Weighted Actions
+Actions can be weighted by using `"weight": 1`. All weighted actions in an event will be rolled, and a single one will be chosen. The higher the weight, the higher the chance. There can be both normal and weighted actions in a single event.
