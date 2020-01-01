@@ -49,3 +49,5 @@ class GiveItem : IntegrationAction {
     }
 }
 ```
+
+### Named Pipe Client
