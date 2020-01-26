@@ -5,6 +5,8 @@ To add an integration to the app, you need two things:
 * A named pipe client connected to the correct pipe. This would generally be in the mod for the game you're adding integration for.
 
 ### IntegrationAction .dll
+This must be a .NET Framework 4.7.2 C# Class Library.
+
 This .dll can be named anything, and only needs to contain classes extending StreamIntegrationApp.API.IntegrationAction. Each of these classes will be used as an action type for configuration.
 
 This .dll goes into a named folder of your choosing in the applications Integrations folder. The name of this folder will be used as the name of the pipe connection. In this folder an Events.txt file should also be added. The Events file will contain JSON for user configuration.
